@@ -1087,11 +1087,61 @@
 
 // export default App
 
+// 
+
 import React from "react";
-import Dashborad from "./Dashborad";
-function App() {
-  return(
-    <Dashborad/>
-  )
-}
-export default App
+// import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+// import HeaderComponent from "./HeaderComponent";
+// import AddData from "./AddData";
+// import ViewData from "./ViewData";
+// import { ProductProvider } from "./ProductContext";
+// import ViewDetails from "./ViewDetails";
+// import Counter from "./CountUp";
+// import Tilt from "./Tilt";
+// import Toast from "./Toast";
+// import Spinner from "./Spinner";
+// import Confit from "./Confit";
+import Dashboard from "./Dashboard";
+import Dashboard1 from "./Dashboard1";
+import Dashboard2 from "./Dashboard2";
+import Dashboard3 from "./Dashboard3";
+import Dashboard4 from "./Dashboard4";
+import Header from "./Header";
+import './App.css'
+
+const App = () => {
+  return (
+    // Uncomment this part when you want routing
+    // <Router>
+    //   <ProductProvider>
+        
+    //     <Routes>
+    //       <Route path="/" element={<HeaderComponent />} />
+    //       <Route path="/adddata" element={<AddData />} />
+    //       <Route path="/viewdata" element={<ViewData />} />
+    //       <Route path="/viewdata/:id" element={<ViewDetails />} />
+    //     </Routes>
+    //   </ProductProvider>
+    // </Router>
+
+    // For now, just showing your Counter
+    // <Counter />  
+    // <Tilt />
+    // <Toast />
+    // <Spinner />
+    // <Confit />
+    <>
+    <Header />
+    <div className="Parent">
+      <div className="child1"><Dashboard /></div>
+      <div className="child2"><Dashboard1 /></div>  
+      <div className="child3"><Dashboard2 /></div> 
+      <div className="child4"><Dashboard3 /></div> 
+      <div className="child5"><Dashboard4 /></div> 
+    </div>
+    </>
+    
+  );
+};
+
+export default App;

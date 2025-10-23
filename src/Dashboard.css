@@ -1,0 +1,15 @@
+.parent {
+    width:750px;
+}
+#chart {
+    
+    width : 700px;
+}
+.area {
+    /* border: 2px solid black; */
+    
+    margin-top: 10px;
+    margin-left: 20px;
+    height: 320px;
+    /* box-shadow: 0px 0px 2px 2px rgb(205, 204, 204); */
+}

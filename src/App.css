@@ -11,7 +11,12 @@
 
 } */
 
-
+.Parent {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  /* background-color: black; */
+}
 /* .container {
   text-align: center;
   margin-top: 50px;
@@ -112,3 +117,4 @@ button {
 .read-the-docs {
   color: #888;
 }
+
